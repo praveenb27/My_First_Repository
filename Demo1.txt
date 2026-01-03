@@ -1,6 +1,5 @@
-Fruits List
-1. apple
-2. Orange
-3. Kiwi
-4. Cherry
-5. Mango
+Veggies List
+1. Tomato
+2. Potato
+3. Carrot
+4. Brinjal
